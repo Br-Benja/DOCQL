@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="339" height="152" viewBox="0 0 339 152">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="339" height="152" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;factor&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M288 31h0"></path>
+<path d="M40 31h20"></path>
+<g>
+<path d="M60 31h32"></path>
+<path d="M236 31h32"></path>
+<path d="M92 31h10"></path>
+<g>
+<path d="M102 31h0"></path>
+<path d="M138 31h0"></path>
+<rect x="102" y="20" width="36" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="120" y="35">NO</text>
+</g>
+<path d="M138 31h10"></path>
+<path d="M148 31h10"></path>
+<g>
+<path d="M158 31h0"></path>
+<path d="M226 31h0"></path>
+<rect x="158" y="20" width="68" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="192" y="35">factor</text>
+</g>
+<path d="M226 31h10"></path>
+</g>
+<path d="M268 31h20"></path>
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 61h0"></path>
+<path d="M268 61h0"></path>
+<path d="M60 61h10"></path>
+<g>
+<path d="M70 61h0"></path>
+<path d="M98 61h0"></path>
+<rect x="70" y="50" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="84" y="65">(</text>
+</g>
+<path d="M98 61h10"></path>
+<path d="M108 61h10"></path>
+<g>
+<path d="M118 61h0"></path>
+<path d="M210 61h0"></path>
+<rect x="118" y="50" width="92" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="164" y="65">expresion</text>
+</g>
+<path d="M210 61h10"></path>
+<path d="M220 61h10"></path>
+<g>
+<path d="M230 61h0"></path>
+<path d="M258 61h0"></path>
+<rect x="230" y="50" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="244" y="65">)</text>
+</g>
+<path d="M258 61h10"></path>
+</g>
+<path d="M268 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+<path d="M40 31a10 10 0 0 1 10 10v40a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 91h50"></path>
+<path d="M218 91h50"></path>
+<rect x="110" y="80" width="108" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="164" y="95">comparacion</text>
+</g>
+<path d="M268 91a10 10 0 0 0 10 -10v-40a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 288 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

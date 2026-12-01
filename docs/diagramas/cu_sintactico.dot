@@ -1,0 +1,30 @@
+digraph CU { rankdir=LR; bgcolor="white"; nodesep=0.12; ranksep=0.7; newrank=true;
+  node [fontname="Arial", fontsize=11];
+  edge [fontname="Arial", fontsize=9, color="#404040", arrowsize=0.7];
+  actor [label=<<FONT POINT-SIZE="26">&#9786;</FONT><BR/>Programador>, shape=none, fontsize=12];
+  pila [label="Pila de\nerrores", shape=box3d, style=filled, fillcolor="#F8CBAD", color="#C55A11", fontsize=11];
+  subgraph cluster_s { label="Analizador sintáctico"; fontname="Arial"; fontsize=13; color="#1F3864"; style="rounded"; penwidth=1.5;
+    S1 [label="S1  Validar la estructura\n(descenso recursivo LL(1))", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=2.9];
+    S2 [label="S2  Construir árbol de\nderivación y AST", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=2.9];
+    S3 [label="S3  Registrar el rol del\nidentificador en la tabla", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=2.9];
+    S4 [label="S4  Capturar token faltante\no inesperado (E201)", shape=ellipse, style=filled, fillcolor="#FCE4D6", color="#C55A11", width=2.9];
+    S5 [label="S5  Capturar sentencia\nsin ';' (E202)", shape=ellipse, style=filled, fillcolor="#FCE4D6", color="#C55A11", width=2.9];
+    S6 [label="S6  Capturar sentencia no\nreconocida (E203)", shape=ellipse, style=filled, fillcolor="#FCE4D6", color="#C55A11", width=2.9];
+    S7 [label="S7  Capturar falta de\nvalor (E204)", shape=ellipse, style=filled, fillcolor="#FCE4D6", color="#C55A11", width=2.9];
+    S8 [label="S8  Recuperarse en modo\npánico (sincronizar en ';')", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=2.9];
+  }
+  actor -> S1 [arrowhead=none, penwidth=1.3];
+  S1 -> S2 [dir=back, label="«extiende»", fontcolor="#555555"];
+  S1 -> S3 [dir=back, label="«extiende»", fontcolor="#555555"];
+  S1 -> S4 [dir=back, label="«extiende»", fontcolor="#555555"];
+  S4 -> pila [color="#C55A11", label="apilar"];
+  S1 -> S5 [dir=back, label="«extiende»", fontcolor="#555555"];
+  S5 -> pila [color="#C55A11", label="apilar"];
+  S1 -> S6 [dir=back, label="«extiende»", fontcolor="#555555"];
+  S6 -> pila [color="#C55A11", label="apilar"];
+  S1 -> S7 [dir=back, label="«extiende»", fontcolor="#555555"];
+  S7 -> pila [color="#C55A11", label="apilar"];
+  S1 -> S8 [dir=back, label="«extiende»", fontcolor="#555555"];
+  { rank=min; actor; }
+  { rank=max; pila; }
+}

@@ -1,0 +1,9 @@
+digraph COM { rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.6;
+  node [fontname="Arial", fontsize=12, shape=circle, width=0.55, fixedsize=true, style=filled, fillcolor=white, color="#1F3864"];
+  edge [fontname="Arial", fontsize=11, color="#404040", arrowsize=0.7];
+  inicio [shape=point, width=0.08]; inicio -> q0;
+  q0 [fillcolor="#D9E2F3"];
+
+  q7 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="MENOS"]; q8 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="comentario (se ignora)"];
+  q0 -> q7 [label="-"]; q7 -> q8 [label="-"]; q8 -> q8 [label="cualquier carácter\nexcepto salto de línea"];
+}

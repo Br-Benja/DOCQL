@@ -1,0 +1,30 @@
+digraph CU { rankdir=LR; bgcolor="white"; nodesep=0.12; ranksep=0.7;
+  node [fontname="Arial", fontsize=14];
+  edge [arrowhead=none, color="#404040"];
+  usuario [label="Usuario\n(estudiante /\ndesarrollador)", shape=none, image="", fontsize=12];
+  subgraph cluster_s { label="Sistema DOCQL"; fontname="Arial"; fontsize=13; color="#404040"; style=rounded;
+  ordering=out;
+    c1 [label="CU-01 Escribir o cargar programa", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c2 [label="CU-02 Ver tokens (léxico)", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c3 [label="CU-03 Validar estructura (sintáctico)", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c4 [label="CU-04 Validar significado\ny ver tabla de símbolos", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c5 [label="CU-05 Ver código intermedio", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c6 [label="CU-06 Generar comando MongoDB", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c7 [label="CU-07 Ejecutar (motor en memoria\no mongosh)", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c8 [label="CU-08 Consultar pila de errores", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c9 [label="CU-09 Recorrer el AFD\ncon un lexema", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+    c10 [label="CU-10 Consultar información\n(portada, PDF técnico, Help)", shape=ellipse, style=filled, fillcolor="#E2EFDA", color="#548235", width=3.2];
+  }
+  mongo [label="Servidor MongoDB\n(opcional)", shape=none, fontsize=12];
+  usuario -> c1;
+  usuario -> c2;
+  usuario -> c3;
+  usuario -> c4;
+  usuario -> c5;
+  usuario -> c6;
+  usuario -> c7;
+  usuario -> c8;
+  usuario -> c9;
+  usuario -> c10;
+  c7 -> mongo [style=dashed];
+}

@@ -1,0 +1,16 @@
+-- Ejemplo principal de la propuesta (sección 2.3)
+USAR tienda;
+
+CREAR COLECCION productos (
+  nombre TEXTO,
+  precio NUMERO,
+  categoria TEXTO
+);
+
+INSERTAR EN productos VALORES { nombre: "Compiladores", precio: 450, categoria: "libros" };
+
+SELECCIONAR nombre, precio
+DE productos
+DONDE precio >= 100 Y categoria = "libros"
+ORDENAR POR precio DESC
+LIMITE 5;

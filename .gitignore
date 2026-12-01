@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+
+# Ejecutable (se genera con: py -m PyInstaller DOCQL.spec --noconfirm --distpath Ejecutable)
+Ejecutable/
+
+# Fotos del equipo y documentos que las incluyen (no se publican)
+recursos/fotos/
+docs/capturas/info_portada.png
+Memoria_Proyecto_DOCQL.pdf
+Memoria_Proyecto_DOCQL.docx
+docs/Manual_Usuario_DOCQL.pdf
+Guia_Exposicion_Final.pdf
+
+# Archivos comprimidos y de sistema
+Avances/*.zip
+desktop.ini
+~$*
+*.tmp

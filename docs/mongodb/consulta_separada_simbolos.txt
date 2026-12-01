@@ -1,0 +1,21 @@
+2) IDENTIFICADORES (los inserta el analizador léxico; el sintáctico registra su rol)
+ID  Lexema                 Rol sintáctico  Líneas
+--  ---------------------  --------------  -----------
+39  escuela                base de datos   4
+40  nombre                 campo           6
+41  calificacion           campo           6, 8, 9, 11
+42  alumnos                colección       7, 12
+43  carrera                campo           11, 13
+44  alumnos_por_carrera    alias           11
+45  calificacion_promedio  alias           11
+
+3) DECLARACIONES POR ÁMBITO (las inserta el analizador semántico)
+ID  Nombre                 Categoría      Tipo    Ámbito    Línea     Información adicional
+--  ---------------------  -------------  ------  --------  --------  -----------------------------------------------------
+39  escuela                Base de datos  —       Global    servidor  Base activa al terminar
+42  alumnos                Colección      —       escuela   servidor  Con esquema, 3 campos (existe en el servidor MongoDB)
+40  nombre                 Campo          TEXTO   alumnos   servidor  Posición 1 (servidor MongoDB)
+43  carrera                Campo          TEXTO   alumnos   servidor  Posición 2 (servidor MongoDB)
+41  calificacion           Campo          NUMERO  alumnos   servidor  Posición 3 (servidor MongoDB)
+44  alumnos_por_carrera    Alias          NUMERO  Consulta  11        CONTAR(*)
+45  calificacion_promedio  Alias          NUMERO  Consulta  11        PROMEDIO(calificacion)

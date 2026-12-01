@@ -1,0 +1,31 @@
+-- Patrones, listas, campos anidados, FECHA, EXISTE y palabras en minúsculas con acentos
+usar celaya;
+
+crear colección clientes (
+  nombre TEXTO,
+  ciudad TEXTO,
+  edad NUMERO,
+  alta FECHA,
+  direccion.calle TEXTO,
+  direccion.cp NUMERO
+);
+
+insertar en clientes valores
+  { nombre: "Ana López", ciudad: "Celaya", edad: 21, alta: "2026-08-20",
+    direccion.calle: "Av. Tecnológico", direccion.cp: 38010 },
+  { nombre: "Andrés Ruiz", ciudad: "León", edad: 34, alta: "2025-12-01" },
+  { nombre: "Beatriz Soto", ciudad: "Querétaro", edad: 28, alta: "2026-01-15" };
+
+-- Ejemplo B de la propuesta
+seleccionar nombre de clientes
+donde nombre parecido "^An" y ciudad en ["Celaya", "León"];
+
+-- Fechas, campos anidados y EXISTE
+seleccionar nombre, direccion.cp de clientes
+donde alta >= "2026-01-01" o direccion.calle existe
+ordenar por nombre asc
+límite 10;
+
+seleccionar ciudad, contar(*) alias total, promedio(edad) alias edad_promedio
+de clientes
+agrupar por ciudad;

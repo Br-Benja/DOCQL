@@ -1,0 +1,8 @@
+-- Errores léxicos (E1xx): el analizador descarta el lexema inválido y sigue leyendo
+USAR tienda;
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO);
+SELECCIONAR # DE productos;                          -- E101 carácter no reconocido
+SELECCIONAR nombre DE productos DONDE precio > 12.3.4; -- E103 número mal formado
+SELECCIONAR nombre DE productos DONDE precio ! 5;    -- E104 operador incompleto
+SELECCIONAR nombre DE productos DONDE 2precio > 5;   -- E105 identificador que inicia con dígito
+INSERTAR EN productos VALORES { nombre: "sin cerrar };

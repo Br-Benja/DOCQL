@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="755" height="151" viewBox="0 0 755 151">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="755" height="151" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;crear&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M704 31h0"></path>
+<path d="M40 31h10"></path>
+<g>
+<path d="M50 31h0"></path>
+<path d="M110 31h0"></path>
+<rect x="50" y="20" width="60" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="80" y="35">CREAR</text>
+</g>
+<path d="M110 31h10"></path>
+<path d="M120 31h10"></path>
+<g>
+<path d="M130 31h0"></path>
+<path d="M222 31h0"></path>
+<rect x="130" y="20" width="92" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="176" y="35">COLECCION</text>
+</g>
+<path d="M222 31h10"></path>
+<path d="M232 31h10"></path>
+<g>
+<path d="M242 31h0"></path>
+<path d="M366 31h0"></path>
+<rect x="242" y="20" width="124" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="304" y="35">IDENTIFICADOR</text>
+</g>
+<path d="M366 31h10"></path>
+<g>
+<path d="M376 31h0"></path>
+<path d="M704 31h0"></path>
+<path d="M376 31h20"></path>
+<g>
+<path d="M396 31h288"></path>
+</g>
+<path d="M684 31h20"></path>
+<path d="M376 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M396 51h0"></path>
+<path d="M684 51h0"></path>
+<path d="M396 51h10"></path>
+<g>
+<path d="M406 51h0"></path>
+<path d="M434 51h0"></path>
+<rect x="406" y="40" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="420" y="55">(</text>
+</g>
+<path d="M434 51h10"></path>
+<path d="M444 51h10"></path>
+<g>
+<path d="M454 51h0"></path>
+<path d="M626 51h0"></path>
+<path d="M454 51h10"></path>
+<g>
+<path d="M464 51h0"></path>
+<path d="M616 51h0"></path>
+<path d="M464 51h10"></path>
+<g>
+<path d="M474 51h0"></path>
+<path d="M534 51h0"></path>
+<rect x="474" y="40" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="504" y="55">campo</text>
+</g>
+<path d="M534 51h10"></path>
+<path d="M544 51h10"></path>
+<g>
+<path d="M554 51h0"></path>
+<path d="M606 51h0"></path>
+<rect x="554" y="40" width="52" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="580" y="55">tipo</text>
+</g>
+<path d="M606 51h10"></path>
+</g>
+<path d="M616 51h10"></path>
+<path d="M464 51a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M464 81h62"></path>
+<path d="M554 81h62"></path>
+<rect x="526" y="70" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="540" y="85">,</text>
+</g>
+<path d="M616 81a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M626 51h10"></path>
+<path d="M636 51h10"></path>
+<g>
+<path d="M646 51h0"></path>
+<path d="M674 51h0"></path>
+<rect x="646" y="40" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="660" y="55">)</text>
+</g>
+<path d="M674 51h10"></path>
+</g>
+<path d="M684 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M 704 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

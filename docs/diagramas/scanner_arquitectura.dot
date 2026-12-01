@@ -1,0 +1,30 @@
+digraph SCAN { rankdir=TB; bgcolor="white"; nodesep=0.45; ranksep=0.38; newrank=true;
+  node [fontname="Arial", fontsize=11, shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", penwidth=1.3];
+  edge [fontname="Arial", fontsize=9.5, color="#404040", arrowsize=0.7];
+  fuente [label="Programa fuente (.docql)", shape=note, fillcolor=white];
+  lector [label=<<B>1. Lector de caracteres</B><BR/><FONT POINT-SIZE="9">texto completo en memoria; posición,<BR/>línea y columna (_avanzar_hasta)</FONT>>];
+  clas [label=<<B>2. Clasificador de caracteres</B><BR/><FONT POINT-SIZE="9">clase(c) → símbolo de Σ<BR/>(letra, dígito, comilla, ...)</FONT>>];
+  afd [label=<<B>3. Autómata finito determinista</B><BR/><FONT POINT-SIZE="9">mover(estado, c) = δ(estado, clase(c))<BR/>subcadena más larga</FONT>>, penwidth=2];
+  tabla [label=<<B>Tabla de transiciones δ</B><BR/><FONT POINT-SIZE="9">q0–q18 + autómata de palabras<BR/>reservadas q19–q208</FONT>>, shape=cylinder, fillcolor="#F2F2F2", color="#7F7F7F"];
+  rec [label=<<B>4. Reconocedor de tokens</B><BR/><FONT POINT-SIZE="9">token_de_estado(estado final) →<BR/>Token(tipo, lexema, valor, línea, col, estado, ID)</FONT>>];
+  ts [label=<<B>Tabla de símbolos</B><BR/><FONT POINT-SIZE="9">ID de la palabra reservada /<BR/>alta del identificador</FONT>>, shape=cylinder, fillcolor="#FFF2CC", color="#BF9000", penwidth=1.6];
+  ign [label=<<B>Filtro</B><BR/><FONT POINT-SIZE="9">blancos (q18) y<BR/>comentarios (q8) se descartan</FONT>>, fillcolor="#F2F2F2", color="#7F7F7F"];
+  err [label=<<B>5. Manejador de errores léxicos</B><BR/><FONT POINT-SIZE="9">E101–E105; descarta el lexema<BR/>inválido y continúa</FONT>>, fillcolor="#F8CBAD", color="#C55A11"];
+  pila [label="Pila de errores", shape=box3d, fillcolor="#F8CBAD", color="#C55A11"];
+  lista [label=<<B>6. Lista de tokens</B><BR/><FONT POINT-SIZE="9">cada token con su ID de la tabla ... + FIN</FONT>>, shape=note, fillcolor="#E2EFDA", color="#548235"];
+  parser [label="Analizador sintáctico\n(consume un token a la vez)", fillcolor="#E2EFDA", color="#548235"];
+  fuente -> lector [label="caracteres"];
+  lector -> clas [label="c"];
+  clas -> afd [label="clase(c)"];
+  afd -> tabla [dir=both, label="consulta δ"];
+  afd -> rec [label="bloqueo en\nestado final"];
+  afd -> err [label="bloqueo en estado\nno final / sin transición", color="#C55A11", fontcolor="#C55A11"];
+  rec -> ts [dir=both, label="ID", color="#BF9000", fontcolor="#7F6000"];
+  rec -> ign;
+  rec -> lista [label="token"];
+  err -> pila [label="apilar(error)", color="#C55A11", fontcolor="#C55A11"];
+  lista -> parser;
+  afd -> lector [label="siguiente\ncarácter", constraint=false];
+  { rank=same; afd; tabla; }
+  { rank=same; rec; err; ts; }
+}

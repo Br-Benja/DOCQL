@@ -1,0 +1,23 @@
+-- ACTUALIZAR y ELIMINAR con condiciones compuestas (ejemplo A de la propuesta)
+USAR tienda;
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO, categoria TEXTO, activo BOOLEANO);
+
+INSERTAR EN productos VALORES
+  { nombre: "Compiladores", precio: 300, categoria: "libros", activo: VERDADERO },
+  { nombre: "Redes", precio: 280, categoria: "libros", activo: VERDADERO },
+  { nombre: "Lápiz", precio: 5, categoria: "papeleria", activo: VERDADERO },
+  { nombre: "Calculadora", precio: 8, categoria: "descontinuado", activo: FALSO };
+
+ACTUALIZAR productos
+ESTABLECER precio = 300, categoria = "ofertas"
+DONDE precio ENTRE 250 Y 350 Y NO categoria = "ofertas";
+
+ACTUALIZAR productos ESTABLECER activo = FALSO
+DONDE categoria EN ["descontinuado", "agotado"];
+
+ELIMINAR DE productos DONDE precio < 10 O categoria = "descontinuado";
+
+-- Operación masiva intencional: se permite con TODO (genera advertencia W303)
+ACTUALIZAR productos ESTABLECER activo = VERDADERO TODO;
+
+SELECCIONAR * DE productos ORDENAR POR nombre;

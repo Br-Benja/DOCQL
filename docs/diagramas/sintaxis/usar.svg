@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="307" height="92" viewBox="0 0 307 92">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="307" height="92" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;usar&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M256 31h0"></path>
+<path d="M40 31h10"></path>
+<g>
+<path d="M50 31h0"></path>
+<path d="M102 31h0"></path>
+<rect x="50" y="20" width="52" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="76" y="35">USAR</text>
+</g>
+<path d="M102 31h10"></path>
+<path d="M112 31h10"></path>
+<g>
+<path d="M122 31h0"></path>
+<path d="M246 31h0"></path>
+<rect x="122" y="20" width="124" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="184" y="35">IDENTIFICADOR</text>
+</g>
+<path d="M246 31h10"></path>
+</g>
+<path d="M 256 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

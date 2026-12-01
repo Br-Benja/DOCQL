@@ -1,0 +1,63 @@
+Servidor MongoDB 9.0.8
+> línea 2: use tienda
+  base de datos activa: tienda
+> línea 3: db.createCollection("productos", { ...
+{
+  ok: 1
+}
+> línea 5: db.productos.insertMany([ ...
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b0e163a5e4765265344d38f'),
+    '1': ObjectId('6b0e163a5e4765265344d390'),
+    '2': ObjectId('6b0e163a5e4765265344d391'),
+    '3': ObjectId('6b0e163a5e4765265344d392')
+  }
+}
+> línea 11: db.productos.updateMany( ...
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 2,
+  modifiedCount: 2,
+  upsertedCount: 0
+}
+> línea 15: db.productos.updateMany( ...
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 0,
+  upsertedCount: 0
+}
+> línea 18: db.productos.deleteMany( ...
+{
+  acknowledged: true,
+  deletedCount: 2
+}
+> línea 21: db.productos.updateMany({}, { $set: { activo: true } })
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 2,
+  modifiedCount: 0,
+  upsertedCount: 0
+}
+> línea 23: db.productos.find().sort({ nombre: 1 })
+[
+  {
+    _id: ObjectId('6b0e163a5e4765265344d38f'),
+    nombre: 'Compiladores',
+    precio: 300,
+    categoria: 'ofertas',
+    activo: true
+  },
+  {
+    _id: ObjectId('6b0e163a5e4765265344d390'),
+    nombre: 'Redes',
+    precio: 300,
+    categoria: 'ofertas',
+    activo: true
+  }
+]

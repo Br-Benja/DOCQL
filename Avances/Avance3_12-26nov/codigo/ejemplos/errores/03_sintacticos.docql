@@ -1,0 +1,11 @@
+-- Errores sintácticos (E2xx): modo pánico, se sincroniza en ';' y continúa
+USAR tienda;
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO, categoria TEXTO);
+SELECCIONAR * productos DE DONDE precio > 100;        -- E201 falta DE
+SELECCIONAR nombre DE productos DONDE precio >;       -- E204 falta el valor
+CREAR COLECCION ventas (total DINERO);                -- E201 tipo inválido
+SELECCIONAR SUMA(precio) DE productos;                -- E201 falta ALIAS
+MOSTRAR productos;                                    -- E203 sentencia no reconocida
+SELECCIONAR nombre DE productos DONDE (precio > 5 Y categoria = "libros";  -- E201 falta ')'
+ELIMINAR DE productos DONDE precio < 5               -- E202 falta ';'
+SELECCIONAR nombre DE productos;

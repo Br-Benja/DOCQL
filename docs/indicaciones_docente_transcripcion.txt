@@ -1,0 +1,64 @@
+[   0.0-   6.0] Quiero hacer un documento donde diga, bueno, este es el lenguaje que vamos a utilizar,
+[   6.0-  13.0] pero este emana de una gramática tal, 0 1 2, una que ustedes estén revisando.
+[  13.0-  19.0] Y proponemos hacer este sublegua, este es un lenguaje para poder llevar a cabo
+[  19.0-  22.0] ciertas consultas o creadas de los cabros.
+[  22.0-  29.0] Entonces, todo ese tipo de información desde lo que es la selección de la gramática
+[  29.0-  35.0] sus características de la gramática, su alfabeto, sus reglas de producción,
+[  35.0-  42.0] sus símbolos regionales que definirían este sublinguaje, habrá que ponerlo.
+[  42.0-  50.0] Igual, pues en otro ámbito sería un cronograma, donde más o menos estarles
+[  50.0-  53.0] cómo van a ser su avance.
+[  54.0-  59.0] Y algo bien importante es observar que utilicen el formato de práctica
+[  59.0-  66.0] para que vayan ustedes creando un documento paralelo al proyecto
+[  66.0-  71.0] donde se van a registrar todos los cambios, las mejoras,
+[  71.0-  79.0] es una memoria del proyecto y tiene que estar en un formato como el de la práctica.
+[  79.0-  83.0] Poco a poco lo irán llenando, conforme vayan avanzando,
+[  83.0-  89.0] designen a alguien que vaya apuntando día tras día los avances del proyecto
+[  89.0-  91.0] para que sí se lleven a cabo.
+[  91.0-  97.0] Y obviamente, en esa bitácora estarán registradas las veces que nos vemos,
+[  97.0- 101.0] que planteen los elementos a mostrar.
+[ 101.0- 106.0] Y algo bien importante es, en cada uno de los análisis eléctricos,
+[ 106.0- 111.0] sintáticos o semánticos por lo menos, si tenemos que buscar los casos de uso,
+[ 111.0- 115.0] es decir, ¿qué es lo que va a atrapar mi analizador lésico,
+[ 115.0- 121.0] mi sintático o mi semántico de acuerdo a este subcompunto que representa este lengua?
+[ 121.0- 127.0] ¿Qué errores para que los pueda encontrar dado que se presenten
+[ 127.0- 129.0] pueda responder a ellos?
+[ 129.0- 134.0] Y a la par, entendiendo que debemos definir ciertas estructuras
+[ 134.0- 136.0] para poder hacer estos análisis.
+[ 136.0- 138.0] Estructuras como la cámara de símbolos,
+[ 138.0- 142.0] estructuras como los autómatas que van a realizar.
+[ 142.0- 145.0] Y mencioné esto de los autómatas porque hay veces que la gente,
+[ 145.0- 148.0] por no hacer el automata, llega y me enseña una codificación
+[ 148.0- 150.0] donde entra un lexema,
+[ 150.0- 153.0] y entra una codificación donde se va preguntando
+[ 153.0- 157.0] ¿este lexema es igual a una palabra reservada?
+[ 157.0- 160.0] Y así, ¿cuál es la manera de hacer?
+[ 160.0- 164.0] Porque el lenguaje de programación que me da el ir,
+[ 164.0- 168.0] de alguna manera me está facilitando las cosas,
+[ 168.0- 171.0] pero la manera de hacerlo correcto es a través de un automata
+[ 171.0- 174.0] que paso a paso y carácter por carácter,
+[ 174.0- 178.0] vaya generando todo un camino para determinar si es
+[ 178.0- 184.0] una palabra reservada, un implicador, un número.
+[ 184.0- 187.0] Entonces, si hay que hacer los autómatas,
+[ 187.0- 190.0] si les pediría que vayan haciendo sus autómatas
+[ 190.0- 193.0] de acuerdo a las necesidades,
+[ 193.0- 196.0] y todo esto poco a poco se va a generar.
+[ 196.0- 199.0] Pero sí la documentación inicial rondaría
+[ 199.0- 204.0] en cuanto a la gramática, a usar su definición,
+[ 204.0- 209.0] el subconjunto del lenguaje que se va a implementar,
+[ 209.0- 214.0] obviamente los diagramas sintáticos en ocasión DNF,
+[ 214.0- 218.0] donde estamos estableciendo qué conlleva cada sentencia,
+[ 218.0- 220.0] cada estructura.
+[ 220.0- 223.0] Y entonces poco a poco vamos a ir agregando.
+[ 223.0- 229.0] Y obvio, en el primer análisis, que es el lésico,
+[ 229.0- 233.0] sí establecen las estructuras base en la tabla de símbolos
+[ 233.0- 236.0] y la pila de ruedas,
+[ 236.0- 240.0] para que ya se vayan concentrando desde ahorita.
+[ 240.0- 242.0] Yo les voy a estar informando,
+[ 242.0- 244.0] si nos vemos ahí en el aula,
+[ 244.0- 248.0] o los invito a que vengan a presentar clave al sistema,
+[ 248.0- 251.0] para que estén ahí al pendiente.
+[ 251.0- 254.0] Muy probablemente ya vamos a estar más de lado del proyecto
+[ 254.0- 256.0] que de los temas.
+[ 256.0- 259.0] Los temas de alguna manera se han cubierto
+[ 259.0- 261.0] en cuanto a los materiales, los videos,
+[ 261.0- 263.0] y todo lo que han hecho y lo han pasado.

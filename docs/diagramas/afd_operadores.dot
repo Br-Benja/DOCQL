@@ -1,0 +1,13 @@
+digraph OPS { rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.6;
+  node [fontname="Arial", fontsize=12, shape=circle, width=0.55, fixedsize=true, style=filled, fillcolor=white, color="#1F3864"];
+  edge [fontname="Arial", fontsize=11, color="#404040", arrowsize=0.7];
+  inicio [shape=point, width=0.08]; inicio -> q0;
+  q0 [fillcolor="#D9E2F3"];
+
+  q9 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="="]; q10 [fillcolor="#FCE4D6"]; q11 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="!="];
+  q12 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="<"]; q13 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="<="]; q14 [shape=doublecircle, fillcolor="#E2EFDA", xlabel=">"]; q15 [shape=doublecircle, fillcolor="#E2EFDA", xlabel=">="];
+  e104 [shape=box, style="rounded,filled", fillcolor="#F8CBAD", fixedsize=false, fontsize=10, label="E104 operador\nincompleto"];
+  q0 -> q9 [label="="]; q0 -> q10 [label="!"]; q10 -> q11 [label="="];
+  q10 -> e104 [label="otro", style=dashed];
+  q0 -> q12 [label="<"]; q12 -> q13 [label="="]; q0 -> q14 [label=">"]; q14 -> q15 [label="="];
+}

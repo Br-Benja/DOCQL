@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="391" height="150" viewBox="0 0 391 150">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="391" height="150" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;agrupacion&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 20 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 30h0"></path>
+<path d="M340 30h0"></path>
+<path d="M40 30h20"></path>
+<g>
+<path d="M60 30h260"></path>
+</g>
+<path d="M320 30h20"></path>
+<path d="M40 30a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 50h0"></path>
+<path d="M320 50h0"></path>
+<path d="M60 50h10"></path>
+<g>
+<path d="M70 50h0"></path>
+<path d="M146 50h0"></path>
+<rect x="70" y="39" width="76" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="108" y="54">AGRUPAR</text>
+</g>
+<path d="M146 50h10"></path>
+<path d="M156 50h10"></path>
+<g>
+<path d="M166 50h0"></path>
+<path d="M210 50h0"></path>
+<rect x="166" y="39" width="44" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="188" y="54">POR</text>
+</g>
+<path d="M210 50h10"></path>
+<path d="M220 50h10"></path>
+<g>
+<path d="M230 50h0"></path>
+<path d="M310 50h0"></path>
+<path d="M230 50h10"></path>
+<g>
+<path d="M240 50h0"></path>
+<path d="M300 50h0"></path>
+<rect x="240" y="39" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="270" y="54">campo</text>
+</g>
+<path d="M300 50h10"></path>
+<path d="M240 50a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M240 80h16"></path>
+<path d="M284 80h16"></path>
+<rect x="256" y="69" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="270" y="84">,</text>
+</g>
+<path d="M300 80a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M310 50h10"></path>
+</g>
+<path d="M320 50a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 340 30 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

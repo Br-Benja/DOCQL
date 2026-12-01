@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="543" height="209" viewBox="0 0 543 209">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="543" height="209" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;orden&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 20 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 30h0"></path>
+<path d="M492 30h0"></path>
+<path d="M40 30h20"></path>
+<g>
+<path d="M60 30h412"></path>
+</g>
+<path d="M472 30h20"></path>
+<path d="M40 30a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 50h0"></path>
+<path d="M472 50h0"></path>
+<path d="M60 50h10"></path>
+<g>
+<path d="M70 50h0"></path>
+<path d="M146 50h0"></path>
+<rect x="70" y="39" width="76" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="108" y="54">ORDENAR</text>
+</g>
+<path d="M146 50h10"></path>
+<path d="M156 50h10"></path>
+<g>
+<path d="M166 50h0"></path>
+<path d="M210 50h0"></path>
+<rect x="166" y="39" width="44" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="188" y="54">POR</text>
+</g>
+<path d="M210 50h10"></path>
+<path d="M220 50h10"></path>
+<g>
+<path d="M230 50h0"></path>
+<path d="M462 50h0"></path>
+<path d="M230 50h10"></path>
+<g>
+<path d="M240 50h0"></path>
+<path d="M452 50h0"></path>
+<path d="M240 50h10"></path>
+<g>
+<path d="M250 50h0"></path>
+<path d="M310 50h0"></path>
+<rect x="250" y="39" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="280" y="54">campo</text>
+</g>
+<path d="M310 50h10"></path>
+<g>
+<path d="M320 50h0"></path>
+<path d="M452 50h0"></path>
+<path d="M320 50h20"></path>
+<g>
+<path d="M340 50h92"></path>
+</g>
+<path d="M432 50h20"></path>
+<path d="M320 50a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M340 70h0"></path>
+<path d="M432 70h0"></path>
+<path d="M340 70h20"></path>
+<g>
+<path d="M360 70h4"></path>
+<path d="M408 70h4"></path>
+<rect x="364" y="59" width="44" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="386" y="74">ASC</text>
+</g>
+<path d="M412 70h20"></path>
+<path d="M340 70a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M360 100h0"></path>
+<path d="M412 100h0"></path>
+<rect x="360" y="89" width="52" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="386" y="104">DESC</text>
+</g>
+<path d="M412 100a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M432 70a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M452 50h10"></path>
+<path d="M240 50a10 10 0 0 0 -10 10v69a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M240 139h92"></path>
+<path d="M360 139h92"></path>
+<rect x="332" y="128" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="346" y="143">,</text>
+</g>
+<path d="M452 139a10 10 0 0 0 10 -10v-69a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M462 50h10"></path>
+</g>
+<path d="M472 50a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 492 30 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

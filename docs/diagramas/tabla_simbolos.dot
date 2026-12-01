@@ -1,0 +1,25 @@
+digraph TS { rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.6;
+  node [fontname="Arial", fontsize=10, shape=plaintext];
+  edge [fontname="Arial", fontsize=9.5, color="#404040", arrowsize=0.7];
+  lex [label="Analizador\nléxico", shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", fontsize=11];
+  sin [label="Analizador\nsintáctico", shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", fontsize=11];
+  sem [label="Analizador\nsemántico", shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", fontsize=11];
+  pal [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="3">
+    <TR><TD BGCOLOR="#1F3864" COLSPAN="3"><FONT COLOR="white"><B>1) Palabras reservadas (precargadas)</B></FONT></TD></TR>
+    <TR><TD BGCOLOR="#D9E2F3"><B>ID</B></TD><TD BGCOLOR="#D9E2F3"><B>Palabra</B></TD><TD BGCOLOR="#D9E2F3"><B>Token</B></TD></TR>
+    <TR><TD>1</TD><TD>USAR</TD><TD>PR_USAR</TD></TR><TR><TD>2</TD><TD>CREAR</TD><TD>PR_CREAR</TD></TR><TR><TD>3</TD><TD>COLECCION</TD><TD>PR_COLECCION</TD></TR><TR><TD>4</TD><TD>INSERTAR</TD><TD>PR_INSERTAR</TD></TR><TR><TD>5</TD><TD>EN</TD><TD>PR_EN</TD></TR><TR><TD>6</TD><TD>VALORES</TD><TD>PR_VALORES</TD></TR><TR><TD>…</TD><TD>…</TD><TD>…</TD></TR><TR><TD>37</TD><TD>FALSO</TD><TD>PR_FALSO</TD></TR><TR><TD>38</TD><TD>NULO</TD><TD>PR_NULO</TD></TR></TABLE>>];
+  ide [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="3">
+    <TR><TD BGCOLOR="#BF9000" COLSPAN="4"><FONT COLOR="white"><B>2) Identificadores</B></FONT></TD></TR>
+    <TR><TD BGCOLOR="#FFF2CC"><B>ID</B></TD><TD BGCOLOR="#FFF2CC"><B>Lexema</B></TD><TD BGCOLOR="#FFF2CC"><B>Rol</B></TD><TD BGCOLOR="#FFF2CC"><B>Líneas</B></TD></TR>
+    <TR><TD>39</TD><TD>tienda</TD><TD>base de datos</TD><TD>2</TD></TR><TR><TD>40</TD><TD>productos</TD><TD>colección</TD><TD>4, 10, 13</TD></TR><TR><TD>41</TD><TD>nombre</TD><TD>campo</TD><TD>5, 10, 12</TD></TR><TR><TD>42</TD><TD>precio</TD><TD>campo</TD><TD>6, 10, 12, 14, 15</TD></TR><TR><TD>43</TD><TD>categoria</TD><TD>campo</TD><TD>7, 10, 14</TD></TR></TABLE>>];
+  dec [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="3">
+    <TR><TD BGCOLOR="#548235" COLSPAN="5"><FONT COLOR="white"><B>3) Declaraciones por ámbito</B></FONT></TD></TR>
+    <TR><TD BGCOLOR="#E2EFDA"><B>ID</B></TD><TD BGCOLOR="#E2EFDA"><B>Nombre</B></TD><TD BGCOLOR="#E2EFDA"><B>Categoría</B></TD><TD BGCOLOR="#E2EFDA"><B>Tipo</B></TD><TD BGCOLOR="#E2EFDA"><B>Ámbito</B></TD></TR>
+    <TR><TD>39</TD><TD>tienda</TD><TD>Base de datos</TD><TD>—</TD><TD>Global</TD></TR><TR><TD>40</TD><TD>productos</TD><TD>Colección</TD><TD>—</TD><TD>tienda</TD></TR><TR><TD>41</TD><TD>nombre</TD><TD>Campo</TD><TD>TEXTO</TD><TD>productos</TD></TR><TR><TD>42</TD><TD>precio</TD><TD>Campo</TD><TD>NUMERO</TD><TD>productos</TD></TR><TR><TD>43</TD><TD>categoria</TD><TD>Campo</TD><TD>TEXTO</TD><TD>productos</TD></TR></TABLE>>];
+  lex -> pal [label="id_palabra(token)"];
+  lex -> ide [label="insertar_identificador()"];
+  sin -> ide [label="registrar_rol()"];
+  sem -> dec [label="insertar / buscar / tipo_de"];
+  ide -> dec [label="mismo ID", color="#BF9000", fontcolor="#7F6000"];
+  { rank=same; lex; sin; sem; }
+}

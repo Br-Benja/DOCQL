@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="307" height="120" viewBox="0 0 307 120">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="307" height="120" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;limite&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 20 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 30h0"></path>
+<path d="M256 30h0"></path>
+<path d="M40 30h20"></path>
+<g>
+<path d="M60 30h176"></path>
+</g>
+<path d="M236 30h20"></path>
+<path d="M40 30a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 50h0"></path>
+<path d="M236 50h0"></path>
+<path d="M60 50h10"></path>
+<g>
+<path d="M70 50h0"></path>
+<path d="M138 50h0"></path>
+<rect x="70" y="39" width="68" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="104" y="54">LIMITE</text>
+</g>
+<path d="M138 50h10"></path>
+<path d="M148 50h10"></path>
+<g>
+<path d="M158 50h0"></path>
+<path d="M226 50h0"></path>
+<rect x="158" y="39" width="68" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="192" y="54">numero</text>
+</g>
+<path d="M226 50h10"></path>
+</g>
+<path d="M236 50a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 256 30 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

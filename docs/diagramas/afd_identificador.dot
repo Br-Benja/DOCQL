@@ -1,0 +1,9 @@
+digraph ID { rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.6;
+  node [fontname="Arial", fontsize=12, shape=circle, width=0.55, fixedsize=true, style=filled, fillcolor=white, color="#1F3864"];
+  edge [fontname="Arial", fontsize=11, color="#404040", arrowsize=0.7];
+  inicio [shape=point, width=0.08]; inicio -> q0;
+  q0 [fillcolor="#D9E2F3"];
+
+  q1 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="IDENTIFICADOR"];
+  q0 -> q1 [label="letra | _"]; q1 -> q1 [label="letra | dígito | _"];
+}

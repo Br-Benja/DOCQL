@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="915" height="92" viewBox="0 0 915 92">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="915" height="92" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;seleccionar&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M864 31h0"></path>
+<path d="M40 31h10"></path>
+<g>
+<path d="M50 31h0"></path>
+<path d="M158 31h0"></path>
+<rect x="50" y="20" width="108" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="104" y="35">SELECCIONAR</text>
+</g>
+<path d="M158 31h10"></path>
+<path d="M168 31h10"></path>
+<g>
+<path d="M178 31h0"></path>
+<path d="M278 31h0"></path>
+<rect x="178" y="20" width="100" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="228" y="35">proyeccion</text>
+</g>
+<path d="M278 31h10"></path>
+<path d="M288 31h10"></path>
+<g>
+<path d="M298 31h0"></path>
+<path d="M334 31h0"></path>
+<rect x="298" y="20" width="36" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="316" y="35">DE</text>
+</g>
+<path d="M334 31h10"></path>
+<path d="M344 31h10"></path>
+<g>
+<path d="M354 31h0"></path>
+<path d="M478 31h0"></path>
+<rect x="354" y="20" width="124" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="416" y="35">IDENTIFICADOR</text>
+</g>
+<path d="M478 31h10"></path>
+<path d="M488 31h10"></path>
+<g>
+<path d="M498 31h0"></path>
+<path d="M566 31h0"></path>
+<rect x="498" y="20" width="68" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="532" y="35">filtro</text>
+</g>
+<path d="M566 31h10"></path>
+<path d="M576 31h10"></path>
+<g>
+<path d="M586 31h0"></path>
+<path d="M686 31h0"></path>
+<rect x="586" y="20" width="100" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="636" y="35">agrupacion</text>
+</g>
+<path d="M686 31h10"></path>
+<path d="M696 31h10"></path>
+<g>
+<path d="M706 31h0"></path>
+<path d="M766 31h0"></path>
+<rect x="706" y="20" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="736" y="35">orden</text>
+</g>
+<path d="M766 31h10"></path>
+<path d="M776 31h10"></path>
+<g>
+<path d="M786 31h0"></path>
+<path d="M854 31h0"></path>
+<rect x="786" y="20" width="68" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="820" y="35">limite</text>
+</g>
+<path d="M854 31h10"></path>
+</g>
+<path d="M 864 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

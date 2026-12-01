@@ -1,0 +1,5 @@
+USAR tienda; CREAR COLECCION productos (nombre TEXTO, precio NUMERO, categoria TEXTO);
+SELECCIONAR nombre productos;           -- falta DE
+SELECCIONAR stock DE productos;         -- campo inexistente
+ELIMINAR DE productos;                  -- borrado sin DONDE
+SELECCIONAR nombre DE productos @;      -- carácter no reconocido

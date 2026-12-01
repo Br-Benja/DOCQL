@@ -1,0 +1,13 @@
+digraph NUM { rankdir=LR; bgcolor="white"; nodesep=0.35; ranksep=0.6;
+  node [fontname="Arial", fontsize=12, shape=circle, width=0.55, fixedsize=true, style=filled, fillcolor=white, color="#1F3864"];
+  edge [fontname="Arial", fontsize=11, color="#404040", arrowsize=0.7];
+  inicio [shape=point, width=0.08]; inicio -> q0;
+  q0 [fillcolor="#D9E2F3"];
+
+  q2 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="NUMERO (entero)"]; q3 [fillcolor="#FCE4D6"]; q4 [shape=doublecircle, fillcolor="#E2EFDA", xlabel="NUMERO (decimal)"];
+  e103 [shape=box, style="rounded,filled", fillcolor="#F8CBAD", fixedsize=false, fontsize=10, label="E103 número\nmal formado"]; e105 [shape=box, style="rounded,filled", fillcolor="#F8CBAD", fixedsize=false, fontsize=10, label="E105 identificador\ninicia con dígito"];
+  q0 -> q2 [label="dígito"]; q2 -> q2 [label="dígito"]; q2 -> q3 [label="."];
+  q3 -> q4 [label="dígito"]; q4 -> q4 [label="dígito"];
+  q3 -> e103 [label="otro", style=dashed]; q4 -> e103 [label=".", style=dashed];
+  q2 -> e105 [label="letra", style=dashed];
+}

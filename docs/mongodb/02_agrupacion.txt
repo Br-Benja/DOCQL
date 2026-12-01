@@ -1,0 +1,57 @@
+Servidor MongoDB 9.0.8
+> línea 2: use tienda
+  base de datos activa: tienda
+> línea 4: db.createCollection("productos", { ...
+{
+  ok: 1
+}
+> línea 6: db.productos.insertMany([ ...
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b0e163475ccd713aefa9c50'),
+    '1': ObjectId('6b0e163475ccd713aefa9c51'),
+    '2': ObjectId('6b0e163475ccd713aefa9c52'),
+    '3': ObjectId('6b0e163475ccd713aefa9c53'),
+    '4': ObjectId('6b0e163475ccd713aefa9c54')
+  }
+}
+> línea 14: db.productos.aggregate([ ...
+[
+  {
+    total: 830,
+    categoria: 'libros'
+  },
+  {
+    total: 370,
+    categoria: 'computo'
+  },
+  {
+    total: 35.5,
+    categoria: 'papeleria'
+  }
+]
+> línea 20: db.productos.aggregate([ ...
+[
+  {
+    cantidad: 2,
+    precio_promedio: 415,
+    mas_caro: 450,
+    mas_barato: 380,
+    categoria: 'libros'
+  },
+  {
+    cantidad: 1,
+    precio_promedio: 250,
+    mas_caro: 250,
+    mas_barato: 250,
+    categoria: 'computo'
+  }
+]
+> línea 29: db.productos.aggregate([ ...
+[
+  {
+    productos_registrados: 5,
+    piezas: 58
+  }
+]

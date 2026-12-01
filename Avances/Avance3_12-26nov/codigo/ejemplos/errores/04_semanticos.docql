@@ -1,0 +1,17 @@
+-- Errores semánticos (E3xx): la sintaxis es correcta pero el significado no
+SELECCIONAR * DE productos;                                   -- E301 sin USAR
+USAR tienda;
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO, categoria TEXTO, activo BOOLEANO);
+CREAR COLECCION productos (clave TEXTO);                      -- E309 colección duplicada
+CREAR COLECCION ventas (total NUMERO, total NUMERO);          -- E309 campo duplicado
+SELECCIONAR * DE clientes;                                    -- E302 colección no declarada
+SELECCIONAR nombre DE productos DONDE stock > 5;              -- E303 campo inexistente
+SELECCIONAR nombre DE productos DONDE precio = "barato";      -- E304 tipos incompatibles
+SELECCIONAR nombre DE productos DONDE activo > VERDADERO;     -- E304 operador no válido
+INSERTAR EN productos VALORES { nombre: 15, precio: 20 };     -- E304 valor incompatible
+SELECCIONAR SUMA(nombre) ALIAS total DE productos;            -- E306 SUMA sobre TEXTO
+SELECCIONAR categoria, SUMA(precio) ALIAS total DE productos; -- E307 falta AGRUPAR POR
+SELECCIONAR nombre DE productos LIMITE 0;                     -- E308 límite inválido
+SELECCIONAR nombre DE productos DONDE precio ENTRE 50 Y 10;   -- E310 rango invertido
+ACTUALIZAR productos ESTABLECER precio = 10;                  -- E305 sin DONDE
+ELIMINAR DE productos;                                        -- E305 sin DONDE

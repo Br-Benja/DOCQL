@@ -1,0 +1,92 @@
+{
+ "servidor": "9.0.8",
+ "mongosh": "mongosh.EXE",
+ "ejemplos": {
+  "01_tienda.docql": {
+   "sentencias": 4,
+   "errores_mongodb": 0
+  },
+  "02_agrupacion.docql": {
+   "sentencias": 6,
+   "errores_mongodb": 0
+  },
+  "03_actualizar_eliminar.docql": {
+   "sentencias": 8,
+   "errores_mongodb": 0
+  },
+  "04_clientes.docql": {
+   "sentencias": 6,
+   "errores_mongodb": 0
+  },
+  "05_sin_esquema.docql": {
+   "sentencias": 6,
+   "errores_mongodb": 0
+  }
+ },
+ "estado": {
+  "01_tienda.docql": {
+   "tienda": {
+    "productos": {
+     "documentos": 1,
+     "validador": [
+      "nombre",
+      "precio",
+      "categoria"
+     ]
+    }
+   }
+  },
+  "02_agrupacion.docql": {
+   "tienda": {
+    "productos": {
+     "documentos": 5,
+     "validador": [
+      "nombre",
+      "precio",
+      "categoria",
+      "stock"
+     ]
+    }
+   }
+  },
+  "03_actualizar_eliminar.docql": {
+   "tienda": {
+    "productos": {
+     "documentos": 2,
+     "validador": [
+      "nombre",
+      "precio",
+      "categoria",
+      "activo"
+     ]
+    }
+   }
+  },
+  "04_clientes.docql": {
+   "celaya": {
+    "clientes": {
+     "documentos": 3,
+     "validador": [
+      "nombre",
+      "ciudad",
+      "edad",
+      "alta",
+      "direccion"
+     ]
+    }
+   }
+  },
+  "05_sin_esquema.docql": {
+   "monitoreo": {
+    "eventos": {
+     "documentos": 1,
+     "validador": null
+    },
+    "logs": {
+     "documentos": 1,
+     "validador": null
+    }
+   }
+  }
+ }
+}

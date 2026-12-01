@@ -1,0 +1,6 @@
+-- Error de traducción (E4xx): el programa es válido hasta el análisis semántico,
+-- pero la operación no se puede traducir a MongoDB.
+USAR tienda;
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO);
+SELECCIONAR nombre DE productos DONDE precio PARECIDO "^4";   -- E401 PARECIDO sobre NUMERO
+SELECCIONAR nombre DE productos DONDE nombre PARECIDO "([a-z";  -- E402 patrón inválido

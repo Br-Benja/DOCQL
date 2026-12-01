@@ -1,0 +1,9 @@
+digraph AP { rankdir=LR; bgcolor="white"; nodesep=0.5;
+  node [fontname="Arial", fontsize=13, shape=circle, width=0.6, fixedsize=true, style=filled, fillcolor=white, color="#1F3864"];
+  edge [fontname="Arial", fontsize=11, color="#404040", arrowsize=0.7];
+  inicio [shape=point, width=0.08]; inicio -> p0;
+  p0 [fillcolor="#D9E2F3"]; p1; p2 [shape=doublecircle, fillcolor="#E2EFDA"];
+  p0 -> p1 [label="ε, Z0 / E Z0"];
+  p1 -> p1 [label="(, ( / ( (\n(, Z0 / ( Z0\n{, { / { {\n{, Z0 / { Z0\n), ( / ε\n}, { / ε\nx, X / X   (otro token)"];
+  p1 -> p2 [label="ε, Z0 / Z0"];
+}

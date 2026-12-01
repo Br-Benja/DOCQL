@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="247" height="121" viewBox="0 0 247 121">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="247" height="121" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;numero&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M196 31h0"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M108 31h0"></path>
+<path d="M40 31h20"></path>
+<g>
+<path d="M60 31h28"></path>
+</g>
+<path d="M88 31h20"></path>
+<path d="M40 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 51h0"></path>
+<path d="M88 51h0"></path>
+<rect x="60" y="40" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="74" y="55">-</text>
+</g>
+<path d="M88 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M108 31h10"></path>
+<g>
+<path d="M118 31h0"></path>
+<path d="M186 31h0"></path>
+<rect x="118" y="20" width="68" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="152" y="35">NUMERO</text>
+</g>
+<path d="M186 31h10"></path>
+</g>
+<path d="M 196 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

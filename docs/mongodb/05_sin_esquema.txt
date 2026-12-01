@@ -1,0 +1,33 @@
+Servidor MongoDB 9.0.8
+> línea 2: use monitoreo
+  base de datos activa: monitoreo
+> línea 4: db.createCollection("logs")
+{
+  ok: 1
+}
+> línea 6: db.logs.insertOne({ nivel: "ERROR", modulo: "pagos", codigo: 500 })
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b0e1644f6d5fa1127c9e869')
+}
+> línea 9: db.eventos.insertOne({ tipo: "login", usuario: "ana", exito: true })
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b0e1644f6d5fa1127c9e86a')
+}
+> línea 11: db.logs.find({ codigo: { $gte: 500 } }, { nivel: 1, modulo: 1, _id: 0 })
+[
+  {
+    nivel: 'ERROR',
+    modulo: 'pagos'
+  }
+]
+> línea 13: db.eventos.find({ $and: [ { exito: true }, { usuario: { $exists: true } } ] })
+[
+  {
+    _id: ObjectId('6b0e1644f6d5fa1127c9e86a'),
+    tipo: 'login',
+    usuario: 'ana',
+    exito: true
+  }
+]

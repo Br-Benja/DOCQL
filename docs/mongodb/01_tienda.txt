@@ -1,0 +1,19 @@
+Servidor MongoDB 9.0.8
+> línea 2: use tienda
+  base de datos activa: tienda
+> línea 4: db.createCollection("productos", { ...
+{
+  ok: 1
+}
+> línea 10: db.productos.insertOne({ nombre: "Compiladores", precio: 450, categoria: "libros" })
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b0e162ebc24da74487c6e27')
+}
+> línea 12: db.productos.find( ...
+[
+  {
+    nombre: 'Compiladores',
+    precio: 450
+  }
+]

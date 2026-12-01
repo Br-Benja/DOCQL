@@ -1,0 +1,40 @@
+digraph D { rankdir=TB; bgcolor="white"; nodesep=0.12; ranksep=0.32; ordering=out;
+  node [fontname="Arial", fontsize=11, shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", height=0.3, margin="0.06,0.03"];
+  edge [color="#555555", arrowhead=none];
+  n1 [label="<sentencia>"];
+  n2 [label="<seleccionar>"];
+  n3 [label=<<B>SELECCIONAR</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">PR_SELECCIONAR</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n2 -> n3;
+  n4 [label="<proyeccion>"];
+  n5 [label="(subárbol desarrollado
+en figura aparte)", shape=plaintext, style="", fontsize=9, fontcolor="#555555"];
+  n4 -> n5 [style=dashed];
+  n2 -> n4;
+  n6 [label=<<B>DE</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">PR_DE</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n2 -> n6;
+  n7 [label=<<B>productos</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">IDENTIFICADOR</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n2 -> n7;
+  n8 [label="<filtro>"];
+  n9 [label="(subárbol desarrollado
+en figura aparte)", shape=plaintext, style="", fontsize=9, fontcolor="#555555"];
+  n8 -> n9 [style=dashed];
+  n2 -> n8;
+  n10 [label="<agrupacion>"];
+  n11 [label="ε", shape=plaintext, style="", fontsize=12];
+  n10 -> n11;
+  n2 -> n10;
+  n12 [label="<orden>"];
+  n13 [label="(subárbol desarrollado
+en figura aparte)", shape=plaintext, style="", fontsize=9, fontcolor="#555555"];
+  n12 -> n13 [style=dashed];
+  n2 -> n12;
+  n14 [label="<limite>"];
+  n15 [label=<<B>LIMITE</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">PR_LIMITE</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n14 -> n15;
+  n16 [label="<numero>"];
+  n17 [label=<<B>5</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">NUMERO</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n16 -> n17;
+  n14 -> n16;
+  n2 -> n14;
+  n1 -> n2;
+}

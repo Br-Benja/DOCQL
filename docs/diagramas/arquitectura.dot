@@ -1,0 +1,30 @@
+digraph ARQ { rankdir=TB; bgcolor="white"; nodesep=0.55; ranksep=0.42; newrank=true;
+  node [fontname="Arial", fontsize=11, shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", penwidth=1.3];
+  edge [fontname="Arial", fontsize=9, color="#404040", arrowsize=0.7, penwidth=1.1];
+  fuente [label="Programa\nDOCQL (.docql)", shape=note, fillcolor=white];
+  lex [label="Analizador léxico\n(AFD carácter\npor carácter)"];
+  sin [label="Analizador sintáctico\n(descendente\nrecursivo LL(1))"];
+  sem [label="Analizador\nsemántico"];
+  ci [label="Generador de\ncódigo intermedio\n(cuádruplos)"];
+  gen [label="Generador de\ncomandos MongoDB"];
+  sal [label="Comandos MongoDB\n(find, aggregate,\ninsertOne, ...)", shape=note, fillcolor="#E2EFDA", color="#548235"];
+  ts [label=<<B>Tabla de símbolos</B><BR/><FONT POINT-SIZE="9">palabras reservadas (ID 1–38)<BR/>identificadores (ID 39+)<BR/>declaraciones por ámbito</FONT>>,
+      shape=cylinder, fillcolor="#FFF2CC", color="#BF9000", penwidth=1.6];
+  pe [label="Pila de errores\n(E1xx-E4xx, Wxxx)", shape=box3d, fillcolor="#F8CBAD", color="#C55A11"];
+  fuente -> lex [label="caracteres"];
+  lex -> sin [label="tokens con ID", penwidth=1.8];
+  sin -> sem [label="AST", penwidth=1.8];
+  sem -> ci [label="AST validado", penwidth=1.8];
+  ci -> gen [label="cuádruplos", penwidth=1.8];
+  gen -> sal [penwidth=1.8];
+  lex -> ts [label="consulta ID de palabra\nreservada / inserta\nidentificador", color="#BF9000", fontcolor="#7F6000"];
+  sin -> ts [label="registra el rol del\nidentificador", color="#BF9000", fontcolor="#7F6000"];
+  sem -> ts [dir=both, label="declara / busca /\ntipo_de", color="#BF9000", fontcolor="#7F6000"];
+  gen -> ts [label="tipo_de", color="#BF9000", fontcolor="#7F6000"];
+  lex -> pe [color="#C55A11", label="E1xx", fontcolor="#C55A11"];
+  sin -> pe [color="#C55A11", label="E2xx", fontcolor="#C55A11"];
+  sem -> pe [color="#C55A11", label="E3xx / Wxxx", fontcolor="#C55A11"];
+  gen -> pe [color="#C55A11", label="E4xx", fontcolor="#C55A11"];
+  { rank=same; sin; ts; }
+  { rank=same; sem; pe; }
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="507" height="92" viewBox="0 0 507 92">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="507" height="92" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;eliminar&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M456 31h0"></path>
+<path d="M40 31h10"></path>
+<g>
+<path d="M50 31h0"></path>
+<path d="M134 31h0"></path>
+<rect x="50" y="20" width="84" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="92" y="35">ELIMINAR</text>
+</g>
+<path d="M134 31h10"></path>
+<path d="M144 31h10"></path>
+<g>
+<path d="M154 31h0"></path>
+<path d="M190 31h0"></path>
+<rect x="154" y="20" width="36" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="172" y="35">DE</text>
+</g>
+<path d="M190 31h10"></path>
+<path d="M200 31h10"></path>
+<g>
+<path d="M210 31h0"></path>
+<path d="M334 31h0"></path>
+<rect x="210" y="20" width="124" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="272" y="35">IDENTIFICADOR</text>
+</g>
+<path d="M334 31h10"></path>
+<path d="M344 31h10"></path>
+<g>
+<path d="M354 31h0"></path>
+<path d="M446 31h0"></path>
+<rect x="354" y="20" width="92" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="400" y="35">condicion</text>
+</g>
+<path d="M446 31h10"></path>
+</g>
+<path d="M 456 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

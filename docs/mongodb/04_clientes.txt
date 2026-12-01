@@ -1,0 +1,55 @@
+Servidor MongoDB 9.0.8
+> línea 2: use celaya
+  base de datos activa: celaya
+> línea 4: db.createCollection("clientes", { ...
+{
+  ok: 1
+}
+> línea 13: db.clientes.insertMany([ ...
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b0e163f7edb5b8bce7edecd'),
+    '1': ObjectId('6b0e163f7edb5b8bce7edece'),
+    '2': ObjectId('6b0e163f7edb5b8bce7edecf')
+  }
+}
+> línea 20: db.clientes.find( ...
+[
+  {
+    nombre: 'Ana López'
+  },
+  {
+    nombre: 'Andrés Ruiz'
+  }
+]
+> línea 24: db.clientes.find( ...
+[
+  {
+    nombre: 'Ana López',
+    direccion: {
+      cp: 38010
+    }
+  },
+  {
+    nombre: 'Beatriz Soto'
+  }
+]
+> línea 29: db.clientes.aggregate([ ...
+[
+  {
+    total: 1,
+    edad_promedio: 34,
+    ciudad: 'León'
+  },
+  {
+    total: 1,
+    edad_promedio: 21,
+    ciudad: 'Celaya'
+  },
+  {
+    total: 1,
+    edad_promedio: 28,
+    ciudad: 'Querétaro'
+  }
+]

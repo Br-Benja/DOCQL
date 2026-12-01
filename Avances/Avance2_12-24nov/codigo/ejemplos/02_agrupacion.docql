@@ -1,0 +1,30 @@
+-- Agregaciones: AGRUPAR POR, funciones, ALIAS, insertMany
+USAR tienda;
+
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO, categoria TEXTO, stock NUMERO);
+
+INSERTAR EN productos VALORES
+  { nombre: "Compiladores", precio: 450, categoria: "libros", stock: 3 },
+  { nombre: "Autómatas", precio: 380, categoria: "libros", stock: 5 },
+  { nombre: "Teclado", precio: 250, categoria: "computo", stock: 10 },
+  { nombre: "Mouse", precio: 120, categoria: "computo", stock: 0 },
+  { nombre: "Cuaderno", precio: 35.5, categoria: "papeleria", stock: 40 };
+
+-- Total vendido por categoría (ejemplo 2.11 de la propuesta)
+SELECCIONAR categoria, SUMA(precio) ALIAS total
+DE productos
+AGRUPAR POR categoria
+ORDENAR POR total DESC;
+
+-- Varias funciones a la vez, con filtro y límite
+SELECCIONAR categoria, CONTAR(*) ALIAS cantidad, PROMEDIO(precio) ALIAS precio_promedio,
+            MAXIMO(precio) ALIAS mas_caro, MINIMO(precio) ALIAS mas_barato
+DE productos
+DONDE stock > 0
+AGRUPAR POR categoria
+ORDENAR POR cantidad DESC, categoria ASC
+LIMITE 2;
+
+-- Agregación sin grupos: un solo resultado para toda la colección
+SELECCIONAR CONTAR(*) ALIAS productos_registrados, SUMA(stock) ALIAS piezas
+DE productos;

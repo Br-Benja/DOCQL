@@ -1,0 +1,9 @@
+-- Paso 1 (ejecutar con F7): crea la base, la colección con su esquema e inserta 3 alumnos en MongoDB
+USAR escuela;
+
+CREAR COLECCION alumnos (nombre TEXTO, carrera TEXTO, calificacion NUMERO);
+
+INSERTAR EN alumnos VALORES
+  { nombre: "Ana", carrera: "Sistemas", calificacion: 9.5 },
+  { nombre: "Luis", carrera: "Industrial", calificacion: 7.8 },
+  { nombre: "Sofía", carrera: "Sistemas", calificacion: 8.9 };

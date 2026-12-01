@@ -1,0 +1,47 @@
+digraph SF { rankdir=TB; bgcolor="white"; nodesep=0.35; ranksep=0.28;
+  node [fontname="Arial", fontsize=10.5, shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864"];
+  edge [fontname="Arial", fontsize=9.5, color="#404040", arrowsize=0.65];
+  ini [label="Inicio", shape=oval, fillcolor="#1F3864", fontcolor=white];
+  q1 [label="¿Quedan caracteres?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  a [label="estado ← q0; inicio ← posición"];
+  b [label="¿Existe δ(estado, c)
+para el carácter c?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  c [label="estado ← δ(estado, c)
+avanzar al siguiente carácter"];
+  d [label="¿Se consumió algún
+carácter?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  e101 [label="apilar E101
+(carácter no reconocido)
+y descartarlo", fillcolor="#F8CBAD", color="#C55A11"];
+  f [label="¿El estado es final?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  ef [label="apilar el error del estado
+(q3→E103, q5→E102, q10→E104)
+y descartar el lexema", fillcolor="#F8CBAD", color="#C55A11"];
+  g [label="¿Número seguido de
+'.' o de una letra?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  e103 [label="apilar E103 / E105
+y descartar el lexema", fillcolor="#F8CBAD", color="#C55A11"];
+  h [label="tipo ← token_de_estado(estado)"];
+  i [label="¿Blanco o comentario?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  j [label="crear Token(tipo, lexema, valor,
+línea, columna, estado)
+y agregarlo a la lista", fillcolor="#E2EFDA", color="#548235"];
+  fin [label="agregar FIN y entregar
+la lista al analizador sintáctico", fillcolor="#E2EFDA", color="#548235"];
+  conA [label="A", shape=circle, width=0.35, fixedsize=true, fillcolor=white, fontsize=11];
+  ini -> q1; conA -> q1; q1 -> a [label="sí"]; q1 -> fin [label="no"];
+  a -> b; b -> c [label="sí"]; c -> b;
+  b -> d [label="no"]; d -> e101 [label="no"]; d -> f [label="sí"];
+  f -> ef [label="no"]; f -> g [label="sí"];
+  g -> e103 [label="sí"]; g -> h [label="no"];
+  h -> i; i -> j [label="no"];
+  r1 [label="A", shape=circle, width=0.35, fixedsize=true, fillcolor=white, fontsize=11];
+  r2 [label="A", shape=circle, width=0.35, fixedsize=true, fillcolor=white, fontsize=11];
+  r3 [label="A", shape=circle, width=0.35, fixedsize=true, fillcolor=white, fontsize=11];
+  r4 [label="A", shape=circle, width=0.35, fixedsize=true, fillcolor=white, fontsize=11];
+  r5 [label="A", shape=circle, width=0.35, fixedsize=true, fillcolor=white, fontsize=11];
+  e101 -> r1; ef -> r2; e103 -> r3; i -> r4 [label="sí (se ignora)"]; j -> r5;
+  nota [label="A = volver a «¿Quedan caracteres?»", shape=plaintext, style="", fontsize=9.5];
+  { rank=same; ini; nota; }
+  { rank=same; conA; q1; }
+}

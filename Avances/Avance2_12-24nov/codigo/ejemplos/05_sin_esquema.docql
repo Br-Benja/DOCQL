@@ -1,0 +1,13 @@
+-- Colecciones sin esquema: se aceptan todos los campos (solo advertencias)
+USAR monitoreo;
+
+CREAR COLECCION logs;
+
+INSERTAR EN logs VALORES { nivel: "ERROR", modulo: "pagos", codigo: 500 };
+
+-- 'eventos' no fue declarada: MongoDB la crea al insertar (W302)
+INSERTAR EN eventos VALORES { tipo: "login", usuario: "ana", exito: VERDADERO };
+
+SELECCIONAR nivel, modulo DE logs DONDE codigo >= 500;
+
+SELECCIONAR * DE eventos DONDE exito = VERDADERO Y usuario EXISTE;

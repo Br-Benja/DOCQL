@@ -1,0 +1,13 @@
+-- Paso 2 (ejecutar con F7 después del paso 1): solo consultas, sin CREAR COLECCION.
+-- DOCQL lee del servidor las colecciones que ya existen y su esquema, valida el programa
+-- y muestra en la pestaña Resultados lo que regresa MongoDB.
+USAR escuela;
+
+SELECCIONAR nombre, calificacion
+DE alumnos
+DONDE calificacion >= 8.5
+ORDENAR POR calificacion DESC;
+
+SELECCIONAR carrera, CONTAR(*) ALIAS alumnos_por_carrera, PROMEDIO(calificacion) ALIAS calificacion_promedio
+DE alumnos
+AGRUPAR POR carrera;

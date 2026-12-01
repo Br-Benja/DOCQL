@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="243" height="152" viewBox="0 0 243 152">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="243" height="152" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;proyeccion&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M192 31h0"></path>
+<path d="M40 31h20"></path>
+<g>
+<path d="M60 31h42"></path>
+<path d="M130 31h42"></path>
+<rect x="102" y="20" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="116" y="35">&#42;</text>
+</g>
+<path d="M172 31h20"></path>
+<path d="M40 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 61h0"></path>
+<path d="M172 61h0"></path>
+<path d="M60 61h10"></path>
+<g>
+<path d="M70 61h0"></path>
+<path d="M162 61h0"></path>
+<rect x="70" y="50" width="92" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="116" y="65">item&#95;proy</text>
+</g>
+<path d="M162 61h10"></path>
+<path d="M70 61a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M70 91h32"></path>
+<path d="M130 91h32"></path>
+<rect x="102" y="80" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="116" y="95">,</text>
+</g>
+<path d="M162 91a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M172 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M 192 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

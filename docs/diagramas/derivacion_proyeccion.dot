@@ -1,0 +1,19 @@
+digraph D { rankdir=TB; bgcolor="white"; nodesep=0.12; ranksep=0.32; ordering=out;
+  node [fontname="Arial", fontsize=11, shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864", height=0.3, margin="0.06,0.03"];
+  edge [color="#555555", arrowhead=none];
+  n1 [label="<proyeccion>"];
+  n2 [label="<item_proy>"];
+  n3 [label="<campo>"];
+  n4 [label=<<B>nombre</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">IDENTIFICADOR</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n3 -> n4;
+  n2 -> n3;
+  n1 -> n2;
+  n5 [label=<<B>,</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">COMA</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n1 -> n5;
+  n6 [label="<item_proy>"];
+  n7 [label="<campo>"];
+  n8 [label=<<B>precio</B><BR/><FONT POINT-SIZE="8" COLOR="#7F6000">IDENTIFICADOR</FONT>>, fillcolor="#FFF2CC", color="#BF9000", shape=box, style="filled"];
+  n7 -> n8;
+  n6 -> n7;
+  n1 -> n6;
+}

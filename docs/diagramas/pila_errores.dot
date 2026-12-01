@@ -1,0 +1,7 @@
+digraph P { bgcolor="white"; node [fontname="Arial", fontsize=12, shape=plaintext];
+  p [label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="7">
+  <TR><TD BORDER="0"></TD><TD BGCOLOR="#1F3864" COLSPAN="3"><FONT COLOR="white"><B>Pila de errores</B></FONT></TD></TR>
+  <TR><TD BORDER="0" ALIGN="RIGHT"><B>CIMA -&gt;</B></TD><TD BGCOLOR="#F8CBAD"><B>E305</B></TD><TD BGCOLOR="#F8CBAD">Semántica</TD><TD BGCOLOR="#F8CBAD">4:1</TD></TR><TR><TD BORDER="0" ALIGN="RIGHT"> </TD><TD BGCOLOR="white"><B>E303</B></TD><TD BGCOLOR="white">Semántica</TD><TD BGCOLOR="white">3:13</TD></TR><TR><TD BORDER="0" ALIGN="RIGHT"> </TD><TD BGCOLOR="white"><B>E201</B></TD><TD BGCOLOR="white">Sintáctica</TD><TD BGCOLOR="white">2:20</TD></TR><TR><TD BORDER="0" ALIGN="RIGHT"><B>BASE -&gt;</B></TD><TD BGCOLOR="white"><B>E101</B></TD><TD BGCOLOR="white">Léxica</TD><TD BGCOLOR="white">5:33</TD></TR></TABLE>>];
+  orden [label="Orden de apilado:\n1) léxico  E101 (línea 5)\n2) sintáctico  E201 (línea 2)\n3) semántico  E303 (línea 3)\n4) semántico  E305 (línea 4)", fontsize=11];
+  orden -> p [style=invis];
+}

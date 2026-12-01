@@ -1,0 +1,27 @@
+Servidor MongoDB 9.0.8
+> línea 4: use escuela
+  base de datos activa: escuela
+> línea 6: db.alumnos.find( ...
+[
+  {
+    nombre: 'Ana',
+    calificacion: 9.5
+  },
+  {
+    nombre: 'Sofía',
+    calificacion: 8.9
+  }
+]
+> línea 11: db.alumnos.aggregate([ ...
+[
+  {
+    alumnos_por_carrera: 2,
+    calificacion_promedio: 9.2,
+    carrera: 'Sistemas'
+  },
+  {
+    alumnos_por_carrera: 1,
+    calificacion_promedio: 7.8,
+    carrera: 'Industrial'
+  }
+]

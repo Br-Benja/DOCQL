@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="499" height="242" viewBox="0 0 499 242">
+<style>
+  path { stroke-width: 2; stroke: #1F3864; fill: none; }
+  text { font-family: Consolas, monospace; font-weight: bold; font-size: 14px; text-anchor: middle; fill: #000; }
+  rect { stroke-width: 2; }
+</style>
+<rect x="0" y="0" width="499" height="242" fill="white" stroke="none"/>
+<text x="8" y="18" style="text-anchor:start; font-family: Arial; font-size: 15px; fill:#1F3864">&lt;comparacion&gt;</text>
+<g transform="translate(5 24)">
+<g transform="translate(.5 .5)">
+<path d="M 20 21 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 31h0"></path>
+<path d="M448 31h0"></path>
+<path d="M40 31h10"></path>
+<g>
+<path d="M50 31h0"></path>
+<path d="M110 31h0"></path>
+<rect x="50" y="20" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="80" y="35">campo</text>
+</g>
+<path d="M110 31h10"></path>
+<g>
+<path d="M120 31h0"></path>
+<path d="M448 31h0"></path>
+<path d="M120 31h20"></path>
+<g>
+<path d="M140 31h76"></path>
+<path d="M352 31h76"></path>
+<path d="M216 31h10"></path>
+<g>
+<path d="M226 31h0"></path>
+<path d="M262 31h0"></path>
+<rect x="226" y="20" width="36" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="244" y="35">op</text>
+</g>
+<path d="M262 31h10"></path>
+<path d="M272 31h10"></path>
+<g>
+<path d="M282 31h0"></path>
+<path d="M342 31h0"></path>
+<rect x="282" y="20" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="312" y="35">valor</text>
+</g>
+<path d="M342 31h10"></path>
+</g>
+<path d="M428 31h20"></path>
+<path d="M120 31a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M140 61h18"></path>
+<path d="M410 61h18"></path>
+<path d="M158 61h10"></path>
+<g>
+<path d="M168 61h0"></path>
+<path d="M204 61h0"></path>
+<rect x="168" y="50" width="36" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="186" y="65">EN</text>
+</g>
+<path d="M204 61h10"></path>
+<path d="M214 61h10"></path>
+<g>
+<path d="M224 61h0"></path>
+<path d="M252 61h0"></path>
+<rect x="224" y="50" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="238" y="65">&#91;</text>
+</g>
+<path d="M252 61h10"></path>
+<path d="M262 61h10"></path>
+<g>
+<path d="M272 61h0"></path>
+<path d="M352 61h0"></path>
+<path d="M272 61h10"></path>
+<g>
+<path d="M282 61h0"></path>
+<path d="M342 61h0"></path>
+<rect x="282" y="50" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="312" y="65">valor</text>
+</g>
+<path d="M342 61h10"></path>
+<path d="M282 61a10 10 0 0 0 -10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M282 91h16"></path>
+<path d="M326 91h16"></path>
+<rect x="298" y="80" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="312" y="95">,</text>
+</g>
+<path d="M342 91a10 10 0 0 0 10 -10v-10a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M352 61h10"></path>
+<path d="M362 61h10"></path>
+<g>
+<path d="M372 61h0"></path>
+<path d="M400 61h0"></path>
+<rect x="372" y="50" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="386" y="65">&#93;</text>
+</g>
+<path d="M400 61h10"></path>
+</g>
+<path d="M428 61a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+<path d="M120 31a10 10 0 0 1 10 10v70a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M140 121h0"></path>
+<path d="M428 121h0"></path>
+<path d="M140 121h10"></path>
+<g>
+<path d="M150 121h0"></path>
+<path d="M210 121h0"></path>
+<rect x="150" y="110" width="60" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="180" y="125">ENTRE</text>
+</g>
+<path d="M210 121h10"></path>
+<path d="M220 121h10"></path>
+<g>
+<path d="M230 121h0"></path>
+<path d="M290 121h0"></path>
+<rect x="230" y="110" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="260" y="125">valor</text>
+</g>
+<path d="M290 121h10"></path>
+<path d="M300 121h10"></path>
+<g>
+<path d="M310 121h0"></path>
+<path d="M338 121h0"></path>
+<rect x="310" y="110" width="28" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="324" y="125">Y</text>
+</g>
+<path d="M338 121h10"></path>
+<path d="M348 121h10"></path>
+<g>
+<path d="M358 121h0"></path>
+<path d="M418 121h0"></path>
+<rect x="358" y="110" width="60" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="388" y="125">valor</text>
+</g>
+<path d="M418 121h10"></path>
+</g>
+<path d="M428 121a10 10 0 0 0 10 -10v-70a10 10 0 0 1 10 -10"></path>
+<path d="M120 31a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M140 151h48"></path>
+<path d="M380 151h48"></path>
+<path d="M188 151h10"></path>
+<g>
+<path d="M198 151h0"></path>
+<path d="M282 151h0"></path>
+<rect x="198" y="140" width="84" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="240" y="155">PARECIDO</text>
+</g>
+<path d="M282 151h10"></path>
+<path d="M292 151h10"></path>
+<g>
+<path d="M302 151h0"></path>
+<path d="M370 151h0"></path>
+<rect x="302" y="140" width="68" height="22" fill="#D9E2F3" stroke="#1F3864"></rect>
+<text x="336" y="155">CADENA</text>
+</g>
+<path d="M370 151h10"></path>
+</g>
+<path d="M428 151a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10"></path>
+<path d="M120 31a10 10 0 0 1 10 10v130a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M140 181h110"></path>
+<path d="M318 181h110"></path>
+<rect x="250" y="170" width="68" height="22" rx="10" ry="10" fill="#E2EFDA" stroke="#548235"></rect>
+<text x="284" y="185">EXISTE</text>
+</g>
+<path d="M428 181a10 10 0 0 0 10 -10v-130a10 10 0 0 1 10 -10"></path>
+</g>
+</g>
+<path d="M 448 31 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</g></svg>

@@ -1,0 +1,19 @@
+digraph F { rankdir=TB; bgcolor="white"; nodesep=0.4; ranksep=0.32;
+  node [fontname="Arial", fontsize=11, shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#1F3864"];
+  edge [fontname="Arial", fontsize=10, color="#404040", arrowsize=0.7];
+  ini [label="Inicio", shape=oval, fillcolor="#1F3864", fontcolor=white];
+  a [label="Análisis léxico: recorrer el AFD;\napilar E1xx y descartar el lexema inválido"];
+  b [label="Análisis sintáctico: descenso recursivo;\nE2xx → modo pánico hasta ';'"];
+  c [label="Análisis semántico: tabla de símbolos;\napilar E3xx / Wxxx"];
+  d [label="¿La pila tiene errores?\n(vacia())", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  e [label="Generar cuádruplos"];
+  f [label="Traducir cuádruplos a MongoDB\n(E4xx si la operación no se puede traducir)"];
+  g [label="¿E4xx?", shape=diamond, fillcolor="#FFF2CC", color="#BF9000"];
+  h [label="Mostrar comandos, tabla de símbolos,\ncuádruplos y advertencias", fillcolor="#E2EFDA", color="#548235"];
+  i [label="Desapilar y mostrar errores ordenados\npor línea (no se traduce)", fillcolor="#F8CBAD", color="#C55A11"];
+  fin [label="Fin", shape=oval, fillcolor="#1F3864", fontcolor=white];
+  ini -> a -> b -> c -> d;
+  d -> e [label="no"]; d -> i [label="sí"];
+  e -> f -> g; g -> h [label="no"]; g -> i [label="sí"];
+  h -> fin; i -> fin;
+}
