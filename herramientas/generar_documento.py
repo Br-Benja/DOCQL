@@ -457,6 +457,55 @@ def indice():
             r._r.append(fc)
 
 
+REPO_GIT = "https://github.com/Br-Benja/DOCQL"
+VIDEO = "https://youtu.be/1RIZqfzkruw"
+
+
+def enlace(p, texto, url, tam=10):
+    """Agrega a un párrafo un hipervínculo que se puede abrir con clic (Word y PDF)."""
+    rid = p.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+                           is_external=True)
+    h = OxmlElement("w:hyperlink")
+    h.set(qn("r:id"), rid)
+    r = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    for etiqueta, attr, valor in (("w:rFonts", "w:ascii", FUENTE), ("w:color", "w:val", "0563C1"),
+                                  ("w:u", "w:val", "single"), ("w:sz", "w:val", str(int(tam * 2)))):
+        e = OxmlElement(etiqueta)
+        e.set(qn(attr), valor)
+        if etiqueta == "w:rFonts":
+            e.set(qn("w:hAnsi"), valor)
+        rpr.append(e)
+    r.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = texto
+    t.set(qn("xml:space"), "preserve")
+    r.append(t)
+    h.append(r)
+    p._p.append(h)
+
+
+def nota_enlaces(color="E2EFDA", borde="548235"):
+    """Recuadro con el repositorio de GitHub y el video demostrativo."""
+    t = doc.add_table(rows=1, cols=1)
+    t.alignment = WD_TABLE_ALIGNMENT.CENTER
+    _bordes(t, color=borde, tam="6")
+    c = t.rows[0].cells[0]
+    _sombrear(c, color)
+    _ancho_celda(c, ANCHO)
+    p = c.paragraphs[0]
+    _runs(p, "**Enlaces del proyecto**", tam=10)
+    _espaciado(p, antes=2, despues=2)
+    for etiqueta, url in (("Repositorio en GitHub (código, ejemplos, pruebas y avances): ", REPO_GIT),
+                          ("Video demostrativo (YouTube): ", VIDEO)):
+        p = c.add_paragraph()
+        _runs(p, "▪ " + etiqueta, tam=10)
+        enlace(p, url, url)
+        _espaciado(p, despues=2)
+    p = doc.add_paragraph()
+    _espaciado(p, despues=4)
+
+
 def nota(texto, color="FFF2CC", borde="BF9000"):
     t = doc.add_table(rows=1, cols=1)
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -587,6 +636,8 @@ nota("**Memoria del proyecto.** Este documento es el registro paralelo al desarr
      "las estructuras base (tabla de símbolos y pila de errores), los casos de uso de cada análisis, el "
      "cronograma y la bitácora de avances, cambios e incidencias. Se actualiza conforme avanza el proyecto.",
      color="DEEAF6", borde="2F5597")
+if FINAL:
+    nota_enlaces()
 if not FINAL:
     pendiente = {2: "el análisis semántico, el código intermedio, la generación de comandos y el IDE",
                  3: "el código intermedio, la generación de comandos y el IDE",
@@ -1823,7 +1874,10 @@ seccion(8, "ANEXOS")
 titulo2("Anexo A. Manual de uso")
 if FINAL:
     parrafo("El manual de usuario completo (con capturas) está en `docs/Manual_Usuario_DOCQL.pdf` y se "
-            "abre desde el programa en **Información → Help** (o con F1). Resumen:", tam=10.5)
+            "abre desde el programa en **Información → Help** (o con F1). El código fuente está en el "
+            "repositorio de GitHub y la demostración completa en el video:", tam=10.5)
+    nota_enlaces()
+    parrafo("Resumen:", tam=10.5)
     codigo("""EJECUTABLE (sin instalar nada)
     Ejecutable\\DOCQL.exe                 doble clic
 

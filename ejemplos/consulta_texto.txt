@@ -1,0 +1,7 @@
+-- Archivo de texto para probar «Archivo → Cargar archivo de texto y analizar»
+USAR tienda;
+CREAR COLECCION productos (nombre TEXTO, precio NUMERO, categoria TEXTO);
+INSERTAR EN productos VALORES
+  { nombre: "Teclado", precio: 250, categoria: "computo" },
+  { nombre: "Cuaderno", precio: 35.5, categoria: "papeleria" };
+SELECCIONAR nombre, precio DE productos DONDE precio > 100;

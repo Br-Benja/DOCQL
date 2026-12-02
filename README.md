@@ -6,6 +6,8 @@ TecNM · Instituto Tecnológico de Celaya · Agosto–Diciembre 2026.
 Equipo: Bautista Rojas Víctor Benjamín · Boyzo Rodríguez Alondra Yaneli ·
 Hernández Luna Diego Leonardo · Zarza Rojas Javier.
 
+Video demostrativo: https://youtu.be/1RIZqfzkruw
+
 > **Sobre este repositorio:** contiene el código, los ejemplos, las pruebas, los diagramas y los avances.
 > No incluye el ejecutable `DOCQL.exe` (se genera con PyInstaller, ver abajo), ni las fotos del equipo, ni los
 > documentos finales que las contienen (memoria, manual de usuario y guía de exposición); esos se
